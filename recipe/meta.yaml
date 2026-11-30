@@ -1,5 +1,5 @@
 {% set name = "posthog" %}
-{% set version = "8.4.0" %}
+{% set version = "8.5.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 9e92f721796e28aa0f5048e35acb4934b3f27ae1f343960675668fcd84992938
+  sha256: d586a5bdd73986b7be86b54dbf6b4604fc3837adc5f7f4384d9351c0a4751e02
 
 build:
   noarch: python
